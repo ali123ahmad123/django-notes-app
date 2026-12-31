@@ -1,6 +1,8 @@
+
 version: "3.3"
-services :
-  web :
-     image: "ali123ahmad123/notes-app:latest"
-     ports :
-         _ "8000:8000"
+
+services:
+  web:
+    image: "ali123ahmad123/notes-app:latest"
+    ports:
+      - "8000:8000"
