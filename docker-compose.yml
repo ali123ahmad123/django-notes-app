@@ -1,5 +1,5 @@
 version: "3.3"
-services:
+services :
   web :
      image: "ali123ahmad123/notes-app:latest"
      ports :
